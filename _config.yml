@@ -1,6 +1,8 @@
 # Written by tools/site_trim.py. Excluded files are still in the repo.
 exclude:
   - "posts/.gitkeep"
+  - "posts/2026-12-12-ai-slop"
+  - "posts/2026-12-13-small-wins"
   - "posts/ad-2026-10-12"
   - "posts/ai-clicks-2026-10-13"
   - "posts/bad-photos-vineyard-reel.mp4"
@@ -12,9 +14,9 @@ exclude:
   - "posts/car-trials-2026-12-07"
   - "posts/carousel-257-2026-10-12"
   - "posts/carousel-3-brands-2026-10-21"
+  - "posts/chatgpt-verify-1212"
   - "posts/electrician-real-work-reel.mp4"
-  - "posts/factory-2026-12-12-img-2716/01-do-you-have-the-grit-cover.jpg"
-  - "posts/factory-2026-12-12-img-2716/01-do-you-have-the-grit.mp4"
+  - "posts/factory-2026-12-12-img-2716"
   - "posts/flash-cut-2026-10-23"
   - "posts/giving-tuesday-2026"
   - "posts/google-maps-avatar-reel.mp4"
@@ -34,6 +36,7 @@ exclude:
   - "posts/nice-website-vs-customers-cellar-reel.mp4"
   - "posts/old-reviews-bar-reel.mp4"
   - "posts/oneline-01-trials-2026-12-07"
+  - "posts/ow-2716-2026-12-11"
   - "posts/pdf-guide-2026-10"
   - "posts/pdf-guide-pack2"
   - "posts/pdf-guide-pack3"
