@@ -1,5 +1,6 @@
 # Written by tools/site_trim.py. Excluded files are still in the repo.
 exclude:
+  - "posts/redo-2026-12-21"
   - "posts/mailboy-part2-2026-12-27"
   - "posts/.gitkeep"
   - "posts/2026-12-12-ai-slop"
